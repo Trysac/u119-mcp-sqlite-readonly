@@ -33,6 +33,15 @@ const server = createServer(db);
 await server.connect(new StdioServerTransport());
 ```
 
+## Command line
+
+Run it from a clone of this repository:
+
+```sh
+npm ci && npm run build
+node dist/bin.js path/to/database.sqlite
+```
+
 ## API Summary
 
 - `openDatabase(bytes: Uint8Array, opts?: { maxDbBytes?: number }): Promise<ReadonlyDb>`
